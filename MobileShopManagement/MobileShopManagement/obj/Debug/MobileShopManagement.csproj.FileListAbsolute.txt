@@ -1,0 +1,16 @@
+E:\rohan\C project\MobileShopManagement\MobileShopManagement\MobileShopManagement\obj\Debug\MobileShopManagement.csproj.AssemblyReference.cache
+E:\rohan\C project\MobileShopManagement\MobileShopManagement\MobileShopManagement\obj\Debug\MobileShopManagement.AddCustomer.resources
+E:\rohan\C project\MobileShopManagement\MobileShopManagement\MobileShopManagement\obj\Debug\MobileShopManagement.AddEmployee.resources
+E:\rohan\C project\MobileShopManagement\MobileShopManagement\MobileShopManagement\obj\Debug\MobileShopManagement.AddMobile.resources
+E:\rohan\C project\MobileShopManagement\MobileShopManagement\MobileShopManagement\obj\Debug\MobileShopManagement.AdminDashboard.resources
+E:\rohan\C project\MobileShopManagement\MobileShopManagement\MobileShopManagement\obj\Debug\MobileShopManagement.Properties.Resources.resources
+E:\rohan\C project\MobileShopManagement\MobileShopManagement\MobileShopManagement\obj\Debug\MobileShopManagement.Sale.resources
+E:\rohan\C project\MobileShopManagement\MobileShopManagement\MobileShopManagement\obj\Debug\MobileShopManagement.csproj.GenerateResource.cache
+E:\rohan\C project\MobileShopManagement\MobileShopManagement\MobileShopManagement\obj\Debug\MobileShopManagement.csproj.CoreCompileInputs.cache
+E:\rohan\C project\MobileShopManagement\MobileShopManagement\MobileShopManagement\bin\Debug\MobileShopManagement.exe.config
+E:\rohan\C project\MobileShopManagement\MobileShopManagement\MobileShopManagement\bin\Debug\MobileShopManagement.exe
+E:\rohan\C project\MobileShopManagement\MobileShopManagement\MobileShopManagement\bin\Debug\MobileShopManagement.pdb
+E:\rohan\C project\MobileShopManagement\MobileShopManagement\MobileShopManagement\obj\Debug\MobileShopManagement.exe
+E:\rohan\C project\MobileShopManagement\MobileShopManagement\MobileShopManagement\obj\Debug\MobileShopManagement.pdb
+E:\rohan\C project\MobileShopManagement\MobileShopManagement\MobileShopManagement\obj\Debug\MobileShopManagement.EmployeeDashboard.resources
+E:\rohan\C project\MobileShopManagement\MobileShopManagement\MobileShopManagement\obj\Debug\MobileShopManagement.Form1.resources
